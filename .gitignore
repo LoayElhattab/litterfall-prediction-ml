@@ -1,0 +1,20 @@
+# R environment and history files
+.Rhistory
+.RData
+.Ruserdata
+.Rapp.history
+
+# RStudio specific user caches
+.Rproj.user/
+
+# Generated plot directories or image files (EDA outputs)
+*.png
+*.docx
+*.jpeg
+
+# Temporary or intermediate data files
+*.csv
+
+# College Rubrics and Findings Report Documents
+Statistical inference Project.pdf
+Statistical Inference Project Findings Report.pdf
